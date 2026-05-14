@@ -1,0 +1,1030 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260514004120E882ZX</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605140041209ASYH1</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Marketing Sensorial — FPB Servicios Comerciales</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>COMPETENCIA DIGITAL DOCENTE NIVEL B2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>David Gracia Rodríguez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto de Marketing Sensorial para FPB. Incluye hilo musical con Suno AI y material PLV con Canva.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778712051782</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1778710569102-jio5kqihm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada y bienvenida</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada y bienvenida</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778710569102-jio5kqihm</odePageId>
+      <odeBlockId>block-1778710636471-z4ihrdxjs</odeBlockId>
+      <blockName>Bienvenido/a al proyecto de Marketing Sensorial!</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778710569102-jio5kqihm</odePageId>
+          <odeBlockId>block-1778710636471-z4ihrdxjs</odeBlockId>
+          <odeIdeviceId>idevice-1778710636470-ifjyat1tv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto aprenderás que el comercio no es solo colocar productos en una estantería. Es crear una experiencia que llega a los sentidos del cliente: la música que escucha, los colores que ve, las sensaciones que siente.A lo largo de 7 sesiones, tu equipo diseñará una propuesta completa de Marketing Sensorial para un establecimiento comercial real, usando herramientas de inteligencia artificial y diseño digital. Usa el menú de la izquierda para navegar por todos los apartados del proyecto. ¡Empezamos!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778710636470-ifjyat1tv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto aprenderás que el comercio no es solo colocar productos en una estantería. Es crear una experiencia que llega a los sentidos del cliente: la música que escucha, los colores que ve, las sensaciones que siente.A lo largo de 7 sesiones, tu equipo diseñará una propuesta completa de Marketing Sensorial para un establecimiento comercial real, usando herramientas de inteligencia artificial y diseño digital. Usa el menú de la izquierda para navegar por todos los apartados del proyecto. ¡Empezamos!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778710569102-jio5kqihm</odePageId>
+      <odeBlockId>block-1778710714751-ua1bisyun</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778710569102-jio5kqihm</odePageId>
+          <odeBlockId>block-1778710714751-ua1bisyun</odeBlockId>
+          <odeIdeviceId>idevice-1778710714751-m3wugnjwo</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778710714751-m3wugnjwo" title="" href="{{context_path}}/content/resources/ranjatm-tshirt-2428521_1920.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/ranjatm-tshirt-2428521_1920.jpg" height="128" width="128" title="" alt="" titlelink="" author="Imagen de <a href="https://pixabay.com/es/users/ranjatm-1062562/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2428521">ranjatm</a> en <a href="https://pixabay.com/es//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2428521">Pixabay</a>" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778710714751-m3wugnjwo","img_0":{"img":"{{context_path}}/content/resources/ranjatm-tshirt-2428521_1920.jpg","thumbnail":"{{context_path}}/content/resources/ranjatm-tshirt-2428521_1920.jpg","title":"","linktitle":"","author":"Imagen de <a href=\"https://pixabay.com/es/users/ranjatm-1062562/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2428521\">ranjatm</a> en <a href=\"https://pixabay.com/es//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2428521\">Pixabay</a>","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778710783369-zq8frne54</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778710783369-zq8frne54</odePageId>
+      <odeBlockId>block-1778710788508-xw5andd2d</odeBlockId>
+      <blockName>¿De qué trata este proyecto?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778710783369-zq8frne54</odePageId>
+          <odeBlockId>block-1778710788508-xw5andd2d</odeBlockId>
+          <odeIdeviceId>idevice-1778710788507-mxswuryo1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Módulo: Técnicas Básicas de Merchandising</p>
+<p>Nivel: FPB Servicios Comerciales</p>
+<p>Duración: 7 sesiones de 55 minutos</p>
+<p>¿Qué es el Marketing Sensorial?</p>
+<p>El marketing sensorial es una estrategia que utilizan los comercios para influir en las emociones y decisiones de compra del cliente a través de los sentidos: la música ambiente, la iluminación, los colores, los aromas o la disposición de los productos.</p>
+<p>¿Qué haremos?</p>
+<p>Cada grupo elegirá un tipo de establecimiento comercial (una tienda de ropa joven, una librería, una floristería…) y diseñará su propuesta de marketing sensorial completa:</p>
+<ul>
+<li>Un hilo musical generado con inteligencia artificial (Suno AI)</li>
+<li>Material de cartelería (PLV) diseñado con Canva</li>
+<li>Una presentación final para defender la propuesta ante la clase</li>
+</ul>
+<p>¿Para qué sirve esto en la vida real?</p>
+<p>El pequeño comercio necesita profesionales que entiendan la digitalización.</p>
+<p>Saber crear contenido digital de calidad sin ser experto/a en diseño o música es una competencia muy valorada en el sector.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778710788507-mxswuryo1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Módulo: Técnicas Básicas de Merchandising</p>\n<p>Nivel: FPB Servicios Comerciales</p>\n<p>Duración: 7 sesiones de 55 minutos</p>\n<p>¿Qué es el Marketing Sensorial?</p>\n<p>El marketing sensorial es una estrategia que utilizan los comercios para influir en las emociones y decisiones de compra del cliente a través de los sentidos: la música ambiente, la iluminación, los colores, los aromas o la disposición de los productos.</p>\n<p>¿Qué haremos?</p>\n<p>Cada grupo elegirá un tipo de establecimiento comercial (una tienda de ropa joven, una librería, una floristería…) y diseñará su propuesta de marketing sensorial completa:</p>\n<ul>\n<li>Un hilo musical generado con inteligencia artificial (Suno AI)</li>\n<li>Material de cartelería (PLV) diseñado con Canva</li>\n<li>Una presentación final para defender la propuesta ante la clase</li>\n</ul>\n<p>¿Para qué sirve esto en la vida real?</p>\n<p>El pequeño comercio necesita profesionales que entiendan la digitalización.</p>\n<p>Saber crear contenido digital de calidad sin ser experto/a en diseño o música es una competencia muy valorada en el sector.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778710783369-zq8frne54</odePageId>
+      <odeBlockId>block-1778710856208-pa8p5zc0b</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778710783369-zq8frne54</odePageId>
+          <odeBlockId>block-1778710856208-pa8p5zc0b</odeBlockId>
+          <odeIdeviceId>idevice-1778710856207-y7vj4woql</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778710856207-y7vj4woql" title="" href="{{context_path}}/content/resources/artisticoperations-mannequin-3858615_1920.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/artisticoperations-mannequin-3858615_1920.jpg" height="128" width="128" title="" alt="" titlelink="" author="Imagen de ArtisticOperations en Pixabay" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778710856207-y7vj4woql","img_0":{"img":"{{context_path}}/content/resources/artisticoperations-mannequin-3858615_1920.jpg","thumbnail":"{{context_path}}/content/resources/artisticoperations-mannequin-3858615_1920.jpg","title":"","linktitle":"","author":"Imagen de ArtisticOperations en Pixabay","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778710881181-2bqdwnovv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y derechos digitales</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778710881181-2bqdwnovv</odePageId>
+      <odeBlockId>block-1778710931014-mmmi45smo</odeBlockId>
+      <blockName>Tu privacidad y tus derechos digitales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778710881181-2bqdwnovv</odePageId>
+          <odeBlockId>block-1778710931014-mmmi45smo</odeBlockId>
+          <odeIdeviceId>idevice-1778710931014-1m0mtym68</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de empezar, lee esto con atención.</p>
+<p>Durante este proyecto utilizarás herramientas digitales como Suno AI, Canva y Google Classroom. Es importante que conozcas tus derechos y responsabilidades:</p>
+<p>🔒 Protección de datos personales</p>
+<p>No compartas datos personales (nombre completo, dirección, teléfono) en ninguna de las plataformas que usaremos.<br />Las cuentas de Canva y Google Classroom del centro están gestionadas por el/la docente y cumplen con el Reglamento General de Protección de Datos (RGPD).<br />Los trabajos que subas a Google Classroom son visibles solo para tu docente y tus compañeros/as de clase, no para el público general.<br />🤖 Uso responsable de la Inteligencia Artificial</p>
+<p>Suno AI genera música a partir de tus indicaciones (prompts). Los archivos creados pueden tener restricciones de uso comercial. Consulta siempre los términos de uso antes de publicar.<br />La IA es una herramienta de apoyo, no un sustituto de tu creatividad. Tu propuesta debe reflejar TUS decisiones y justificaciones.<br />🖼️ Derechos de autor e imágenes</p>
+<p>Usa solo imágenes con licencia libre (Pixabay, Unsplash, Pexels) o de elaboración propia.<br />Indica siempre la fuente y la licencia de cualquier imagen o recurso que utilices.<br />No copies diseños de otras personas sin citar la autoría.<br />📱 Huella digital</p>
+<p>Todo lo que publicas en internet deja una huella. Actúa siempre de forma responsable, respetuosa y ética.<br />Referencia legal: Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD). RGPD (UE) 2016/679.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778710931014-1m0mtym68","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de empezar, lee esto con atención.</p>\n<p>Durante este proyecto utilizarás herramientas digitales como Suno AI, Canva y Google Classroom. Es importante que conozcas tus derechos y responsabilidades:</p>\n<p>🔒 Protección de datos personales</p>\n<p>No compartas datos personales (nombre completo, dirección, teléfono) en ninguna de las plataformas que usaremos.<br />Las cuentas de Canva y Google Classroom del centro están gestionadas por el/la docente y cumplen con el Reglamento General de Protección de Datos (RGPD).<br />Los trabajos que subas a Google Classroom son visibles solo para tu docente y tus compañeros/as de clase, no para el público general.<br />🤖 Uso responsable de la Inteligencia Artificial</p>\n<p>Suno AI genera música a partir de tus indicaciones (prompts). Los archivos creados pueden tener restricciones de uso comercial. Consulta siempre los términos de uso antes de publicar.<br />La IA es una herramienta de apoyo, no un sustituto de tu creatividad. Tu propuesta debe reflejar TUS decisiones y justificaciones.<br />🖼️ Derechos de autor e imágenes</p>\n<p>Usa solo imágenes con licencia libre (Pixabay, Unsplash, Pexels) o de elaboración propia.<br />Indica siempre la fuente y la licencia de cualquier imagen o recurso que utilices.<br />No copies diseños de otras personas sin citar la autoría.<br />📱 Huella digital</p>\n<p>Todo lo que publicas en internet deja una huella. Actúa siempre de forma responsable, respetuosa y ética.<br />Referencia legal: Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD). RGPD (UE) 2016/679.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778710974309-z5qu1m8dh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vas a crear? </pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vas a crear? </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778710974309-z5qu1m8dh</odePageId>
+      <odeBlockId>block-1778710979601-i10xlw0v1</odeBlockId>
+      <blockName>Tu misión: diseña una propuesta de Marketing Sensorial</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778710974309-z5qu1m8dh</odePageId>
+          <odeBlockId>block-1778710979601-i10xlw0v1</odeBlockId>
+          <odeIdeviceId>idevice-1778710979600-32f2h462k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al finalizar el proyecto, tu grupo deberá entregar una propuesta completa de Marketing Sensorial para un establecimiento comercial. Aquí tienes el resumen de todo lo que incluirá:</p>
+<p>📋 Ficha del establecimiento</p>
+<p>Nombre y tipo de comercio elegido<br />Descripción del público objetivo (perfil de cliente ideal)<br />Sensaciones que queréis provocar en el cliente<br />🎵 Hilo musical (Suno AI)</p>
+<p>2 propuestas musicales generadas con Suno AI<br />Justificación de por qué cada una encaja con vuestro cliente<br />🎨 Material PLV (Canva)</p>
+<p>1 cartel de oferta o promoción<br />1 vinilo de escaparate o cartelería temática<br />🎤 Presentación final</p>
+<p>Exposición oral ante la clase (o vídeo/portfolio digital como alternativa)<br />Duración: 5-7 minutos por grupo<br />Debe incluir todos los elementos anteriores y su justificación<br />📁 Entrega en Google Classroom</p>
+<p>Todos los archivos antes de finalizar la sesión 7</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778710979600-32f2h462k","textInfoDurationInput":"","textInfoDurationTextInput":"⏱️ Tienes 7 sesiones de 55 minutos. Organiza bien el tiempo con tu equipo.","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al finalizar el proyecto, tu grupo deberá entregar una propuesta completa de Marketing Sensorial para un establecimiento comercial. Aquí tienes el resumen de todo lo que incluirá:</p>\n<p>📋 Ficha del establecimiento</p>\n<p>Nombre y tipo de comercio elegido<br />Descripción del público objetivo (perfil de cliente ideal)<br />Sensaciones que queréis provocar en el cliente<br />🎵 Hilo musical (Suno AI)</p>\n<p>2 propuestas musicales generadas con Suno AI<br />Justificación de por qué cada una encaja con vuestro cliente<br />🎨 Material PLV (Canva)</p>\n<p>1 cartel de oferta o promoción<br />1 vinilo de escaparate o cartelería temática<br />🎤 Presentación final</p>\n<p>Exposición oral ante la clase (o vídeo/portfolio digital como alternativa)<br />Duración: 5-7 minutos por grupo<br />Debe incluir todos los elementos anteriores y su justificación<br />📁 Entrega en Google Classroom</p>\n<p>Todos los archivos antes de finalizar la sesión 7</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778711034908-v4g268t7r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos y curación de contenidos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos y curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778711034908-v4g268t7r</odePageId>
+      <odeBlockId>block-1778711043990-l5lngd7zc</odeBlockId>
+      <blockName>Recursos que necesitas para el proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711034908-v4g268t7r</odePageId>
+          <odeBlockId>block-1778711043990-l5lngd7zc</odeBlockId>
+          <odeIdeviceId>idevice-1778711043989-h5iwcujr6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí encontrarás todo lo que necesitas para completar el proyecto: tutoriales de Suno AI, plantillas de Canva, vídeos sobre marketing sensorial y las instrucciones paso a paso.</p>
+<p><a href="https://padlet.com/davidgracia95/5-1-curacion-de-contenido-1expsd2gzxunv9he">https://padlet.com/davidgracia95/5-1-curacion-de-contenido-1expsd2gzxunv9he</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711043989-h5iwcujr6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí encontrarás todo lo que necesitas para completar el proyecto: tutoriales de Suno AI, plantillas de Canva, vídeos sobre marketing sensorial y las instrucciones paso a paso.</p>\n<p><a href=\"https://padlet.com/davidgracia95/5-1-curacion-de-contenido-1expsd2gzxunv9he\">https://padlet.com/davidgracia95/5-1-curacion-de-contenido-1expsd2gzxunv9he</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778711034908-v4g268t7r</odePageId>
+      <odeBlockId>block-1778711116335-r65wzoho0</odeBlockId>
+      <blockName>Herramientas y recursos del profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711034908-v4g268t7r</odePageId>
+          <odeBlockId>block-1778711116335-r65wzoho0</odeBlockId>
+          <odeIdeviceId>idevice-1778711116334-mizsehnka</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Selección de herramientas digitales utilizadas en el día a día del aula, compartidas para que otros docentes puedan enriquecerse con esta propuesta.</p>
+<p><a href="https://davidgracia.symbaloo.com/home/mix/13eOcXNREV">https://davidgracia.symbaloo.com/home/mix/13eOcXNREV</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711116334-mizsehnka","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Selección de herramientas digitales utilizadas en el día a día del aula, compartidas para que otros docentes puedan enriquecerse con esta propuesta.</p>\n<p><a href=\"https://davidgracia.symbaloo.com/home/mix/13eOcXNREV\">https://davidgracia.symbaloo.com/home/mix/13eOcXNREV</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778711217042-jxbz0s05i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organización del proyecto</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778711217042-jxbz0s05i</odePageId>
+      <odeBlockId>block-1778711221962-bxl2f1qer</odeBlockId>
+      <blockName>Cómo se organiza el proyecto sesión a sesión</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711217042-jxbz0s05i</odePageId>
+          <odeBlockId>block-1778711221962-bxl2f1qer</odeBlockId>
+          <odeIdeviceId>idevice-1778711221961-npl9swu1i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí tienes la línea temporal del proyecto para que puedas ver de un golpe todo lo que haremos, cuándo y con qué herramientas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711221961-npl9swu1i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí tienes la línea temporal del proyecto para que puedas ver de un golpe todo lo que haremos, cuándo y con qué herramientas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778711217042-jxbz0s05i</odePageId>
+      <odeBlockId>block-1778711351108-hgjxrj2p0</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711217042-jxbz0s05i</odePageId>
+          <odeBlockId>block-1778711351108-hgjxrj2p0</odeBlockId>
+          <odeIdeviceId>idevice-1778711351107-ptdk35qd7</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778711351107-ptdk35qd7" title="" href="{{context_path}}/content/resources/mceclip0.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/mceclip0.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711351107-ptdk35qd7","img_0":{"img":"{{context_path}}/content/resources/mceclip0.jpg","thumbnail":"{{context_path}}/content/resources/mceclip0.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778711405919-ic1yeyoqc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tareas y criterios de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas y criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778711405919-ic1yeyoqc</odePageId>
+      <odeBlockId>block-1778711410681-itk50ybgm</odeBlockId>
+      <blockName>¿Cómo se evalúa el proyecto?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711405919-ic1yeyoqc</odePageId>
+          <odeBlockId>block-1778711410681-itk50ybgm</odeBlockId>
+          <odeIdeviceId>idevice-1778711410680-iuz0bmykc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Cada tarea del proyecto está asociada a un criterio de evaluación. Conocerlos desde el principio te ayuda a saber exactamente qué se espera de ti.</p>
+<p><a href="https://docs.google.com/document/d/1L_VK5uu1D51U69qfSJ10zK3Iq7iPc2HP/edit?usp=sharing&amp;ouid=115300362967714010681&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener" title="">Tareas y Criterios de evaluación</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711410680-iuz0bmykc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Cada tarea del proyecto está asociada a un criterio de evaluación. Conocerlos desde el principio te ayuda a saber exactamente qué se espera de ti.</p>\n<p><a href=\"https://docs.google.com/document/d/1L_VK5uu1D51U69qfSJ10zK3Iq7iPc2HP/edit?usp=sharing&amp;ouid=115300362967714010681&amp;rtpof=true&amp;sd=true\" target=\"_blank\" rel=\"noopener\" title=\"\">Tareas y Criterios de evaluación</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778711497533-trbg3p005</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778711497533-trbg3p005</odePageId>
+      <odeBlockId>block-1778711578066-wn9f2suuw</odeBlockId>
+      <blockName>Rúbrica del producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711497533-trbg3p005</odePageId>
+          <odeBlockId>block-1778711578066-wn9f2suuw</odeBlockId>
+          <odeIdeviceId>idevice-1778711578065-dy2j211h6</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778711578065-dy2j211h6" title="" href="{{context_path}}/content/resources/Rubrica.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Rubrica.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711578065-dy2j211h6","img_0":{"img":"{{context_path}}/content/resources/Rubrica.png","thumbnail":"{{context_path}}/content/resources/Rubrica.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778711497533-trbg3p005</odePageId>
+      <odeBlockId>block-1778711667363-r0cuv0z6y</odeBlockId>
+      <blockName>Lista de cotejo de proceso (sesiones 3, 4 y 5)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711497533-trbg3p005</odePageId>
+          <odeBlockId>block-1778711667363-r0cuv0z6y</odeBlockId>
+          <odeIdeviceId>idevice-1778711667362-14y3o7tuj</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778711667362-14y3o7tuj" title="" href="{{context_path}}/content/resources/Lista de cotejo.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Lista de cotejo.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711667362-14y3o7tuj","img_0":{"img":"{{context_path}}/content/resources/Lista de cotejo.png","thumbnail":"{{context_path}}/content/resources/Lista de cotejo.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778711497533-trbg3p005</odePageId>
+      <odeBlockId>block-1778711726311-eivpk8qej</odeBlockId>
+      <blockName>Diana de autoevaluación (sesión 7)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711497533-trbg3p005</odePageId>
+          <odeBlockId>block-1778711726311-eivpk8qej</odeBlockId>
+          <odeIdeviceId>idevice-1778711726310-f0i9chbxp</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778711726310-f0i9chbxp" title="" href="{{context_path}}/content/resources/Autoev.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Autoev.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711726310-f0i9chbxp","img_0":{"img":"{{context_path}}/content/resources/Autoev.png","thumbnail":"{{context_path}}/content/resources/Autoev.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778711767712-9aqhnjs5k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778711767712-9aqhnjs5k</odePageId>
+      <odeBlockId>block-1778711771758-0l0hvuqsd</odeBlockId>
+      <blockName>Guía didáctica para el profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711767712-9aqhnjs5k</odePageId>
+          <odeBlockId>block-1778711771758-0l0hvuqsd</odeBlockId>
+          <odeIdeviceId>idevice-1778711771757-b0zr4dsor</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este documento está dirigido al profesorado que quiera aplicar este proyecto en su aula.</p>
+<p>Descripción del proyecto Propuesta de Marketing Sensorial para FPB Servicios Comerciales, módulo de Técnicas Básicas de Merchandising. Duración: 7 sesiones. Metodología: Aprendizaje Basado en Proyectos (ABP) con uso de herramientas de IA generativa.</p>
+<p>Competencias específicas trabajadas CE1, CE2, CE3, CE4 del módulo de Técnicas Básicas de Merchandising. Competencia Digital del alumnado (uso responsable y creativo de herramientas IA).</p>
+<p>Tabla de tareas y criterios de evaluación (Copia aquí la tabla de la actividad 6.1 o enlaza el Google Doc)</p>
+<p>Recomendaciones para la aplicación en el aula</p>
+<p>Verificar previamente el acceso a Suno AI y Canva desde los ordenadores del aula.<br />Tener preparado el Plan B técnico (ver nodo de organización).<br />Aplicar las alternativas DUA desde el inicio: informar al alumnado de que la presentación oral puede sustituirse por vídeo o portfolio digital.<br />Se recomienda realizar la sesión 1 en gran grupo antes de dividirse en equipos.<br />Atención a la diversidad (DUA) El proyecto incorpora múltiples formas de expresión (oral, visual, musical, digital) que permiten que todo el alumnado demuestre su aprendizaje independientemente de sus dificultades de expresión escrita u oral.</p>
+<p>Licencia Este material se publica bajo licencia Creative Commons BY-SA 4.0. Puedes usarlo, adaptarlo y redistribuirlo citando la autoría.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711771757-b0zr4dsor","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este documento está dirigido al profesorado que quiera aplicar este proyecto en su aula.</p>\n<p>Descripción del proyecto Propuesta de Marketing Sensorial para FPB Servicios Comerciales, módulo de Técnicas Básicas de Merchandising. Duración: 7 sesiones. Metodología: Aprendizaje Basado en Proyectos (ABP) con uso de herramientas de IA generativa.</p>\n<p>Competencias específicas trabajadas CE1, CE2, CE3, CE4 del módulo de Técnicas Básicas de Merchandising. Competencia Digital del alumnado (uso responsable y creativo de herramientas IA).</p>\n<p>Tabla de tareas y criterios de evaluación (Copia aquí la tabla de la actividad 6.1 o enlaza el Google Doc)</p>\n<p>Recomendaciones para la aplicación en el aula</p>\n<p>Verificar previamente el acceso a Suno AI y Canva desde los ordenadores del aula.<br />Tener preparado el Plan B técnico (ver nodo de organización).<br />Aplicar las alternativas DUA desde el inicio: informar al alumnado de que la presentación oral puede sustituirse por vídeo o portfolio digital.<br />Se recomienda realizar la sesión 1 en gran grupo antes de dividirse en equipos.<br />Atención a la diversidad (DUA) El proyecto incorpora múltiples formas de expresión (oral, visual, musical, digital) que permiten que todo el alumnado demuestre su aprendizaje independientemente de sus dificultades de expresión escrita u oral.</p>\n<p>Licencia Este material se publica bajo licencia Creative Commons BY-SA 4.0. Puedes usarlo, adaptarlo y redistribuirlo citando la autoría.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778711797463-hno4mrm2b</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778711797463-hno4mrm2b</odePageId>
+      <odeBlockId>block-1778711800426-gjnqahiao</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778711797463-hno4mrm2b</odePageId>
+          <odeBlockId>block-1778711800426-gjnqahiao</odeBlockId>
+          <odeIdeviceId>idevice-1778711800425-4p21w8elp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: David Gracia Rodríguez</p>
+<p>Centro educativo: San Rafael del Señor Obispo, Córdoba, Andalucía</p>
+<p>Descripción: Proyecto de Marketing Sensorial para FPB Servicios Comerciales.</p>
+<p>Recurso Educativo Abierto creado con eXeLearning 3 en el marco del curso de Competencia Digital Docente Nivel B2 de la Junta de Andalucía. Año: 2025</p>
+<p>Licencia: Creative Commons Reconocimiento-Compartir Igual 4.0 Internacional (CC BY-SA 4.0) Puedes usar, adaptar y redistribuir este material siempre que cites la autoría y compartas con la misma licencia. </p>
+<p><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" title="">Más info sobre la licencia</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778711800425-4p21w8elp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: David Gracia Rodríguez</p>\n<p>Centro educativo: San Rafael del Señor Obispo, Córdoba, Andalucía</p>\n<p>Descripción: Proyecto de Marketing Sensorial para FPB Servicios Comerciales.</p>\n<p>Recurso Educativo Abierto creado con eXeLearning 3 en el marco del curso de Competencia Digital Docente Nivel B2 de la Junta de Andalucía. Año: 2025</p>\n<p>Licencia: Creative Commons Reconocimiento-Compartir Igual 4.0 Internacional (CC BY-SA 4.0) Puedes usar, adaptar y redistribuir este material siempre que cites la autoría y compartas con la misma licencia. </p>\n<p><a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" title=\"\">Más info sobre la licencia</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
